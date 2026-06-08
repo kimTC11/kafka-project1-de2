@@ -3,9 +3,7 @@
 Kiểm tra kết nối tới 3 brokers
 
 ```shell
-telnet HOST1 PORT1
-telnet HOST2 PORT2
-telnet HOST3 PORT3 
+telnet HOST PORT
 ```
 
 Trong đó thông tin về `HOST`, `PORT` sẽ được gửi sau.
@@ -23,7 +21,7 @@ docker run --rm -ti --name kafka-streaming \
 -e HADOOP_CONF_DIR=/spark/hadoop-conf/ \
 -e PYSPARK_DRIVER_PYTHON='python' \
 -e PYSPARK_PYTHON='./environment/bin/python' \
--e KAFKA_BOOTSTRAP_SERVERS='HOST1:PORT1,HOST2:PORT2,HOST3:PORT3' \
+-e KAFKA_BOOTSTRAP_SERVERS='HOST:PORT' \
 -e KAFKA_SASL_JAAS_CONFIG='org.apache.kafka.common.security.plain.PlainLoginModule required username="username" password="password";' \
 unigap/spark:3.5 bash -c "(cd /spark/11-kafka-streaming && zip -r /tmp/util.zip util/*) &&
 conda env create --file /spark/environment.yml &&
