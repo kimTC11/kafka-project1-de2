@@ -1,6 +1,6 @@
 ## 1. Kiểm tra kết nối tới Kafka server
 
-Kiểm tra kết nối tới 3 brokers
+Kiểm tra kết nối tới broker
 
 ```shell
 telnet HOST PORT
