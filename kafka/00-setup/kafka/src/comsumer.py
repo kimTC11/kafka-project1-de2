@@ -62,3 +62,5 @@ except KeyboardInterrupt:
 
 finally:
     consumer.close()
+    
+#save batchs (timeout=?)
