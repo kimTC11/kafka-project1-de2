@@ -1,0 +1,39 @@
+env:
+  detail: prod
+config_base_template:
+  postgres:
+    type_driver: jdbc
+    driver: org.postgresql.Driver
+    url_template: jdbc:postgresql://HOST:PORT/DATABASE
+  oracle:
+    type_driver: jdbc
+    driver: oracle.jdbc.driver.OracleDriver
+    url_template: jdbc:oracle:thin:@HOST:PORT/SERVICE_NAME
+dwh:
+  host: localhost
+  port: 5433
+  datawarehouse: datawarehouse
+  username: postgres
+  password: 25112004
+
+bronze_db:
+  engin_db: postgres
+  host: postgres
+  port: 5432
+  database: postgres
+  username: postgres
+  password: 25112004
+
+kafka:
+  brokers: "kafka-0:9092,kafka-1:9092,kafka-2:9092"
+  topic: "product_view_local_v4"
+  checkpoint_dir: "file:///tmp/checkpoint_raw_events_realtime_v6"
+  username: "kafka"
+  password: "UnigapKafka@2024"
+
+redis:
+  host: 
+  port: 
+  password: 
+  db: 
+  socket_timeout: 

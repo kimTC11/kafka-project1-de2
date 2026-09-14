@@ -1,0 +1,4 @@
+pyspark_conda_env.tar.gz
+resources/input/*.BIN
+resources/output/*.csv
+hs_err_pid*.log
